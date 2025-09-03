@@ -1,0 +1,9 @@
+p{
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    margin-bottom: 1rem;
+    width:100%;
+    text-align: center;
+}
