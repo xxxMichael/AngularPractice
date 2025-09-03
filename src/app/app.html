@@ -1,13 +1,15 @@
-<h1>App web Compoents</h1>
-<style>
-h1{
+<mat-drawer-container>
+  <mat-drawer mode="side" opened class="drawe">
+    <app-menu>
 
-  text-align: center;
-  
-}
+    </app-menu>
+  </mat-drawer>
+  <mat-drawer-content>
+    <router-outlet />
+  </mat-drawer-content>
+</mat-drawer-container>
 
-
-</style>
-<router-outlet />  <!-- permite navegar por las rutas ,si se elimina no se podra navegar  -->
-<app-header></app-header>
-<app-footer></app-footer>
+<!-- permite navegar por las rutas ,si se elimina no se podra navegar  -->
+<!--<app-header></app-header> -->
+<!--<app-footer></app-footer> -->
+<app-login></app-login>
