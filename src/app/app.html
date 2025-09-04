@@ -1,15 +1,11 @@
-<mat-drawer-container>
-  <mat-drawer mode="side" opened class="drawe">
-    <app-menu>
-
-    </app-menu>
+<mat-drawer-container class="drawer-container">
+  <mat-drawer mode="side" opened="true" class="drawer">
+    <app-menu></app-menu>
   </mat-drawer>
   <mat-drawer-content>
-    <router-outlet />
+    <router-outlet></router-outlet>
   </mat-drawer-content>
 </mat-drawer-container>
 
-<!-- permite navegar por las rutas ,si se elimina no se podra navegar  -->
-<!--<app-header></app-header> -->
-<!--<app-footer></app-footer> -->
-<app-login></app-login>
+
+
