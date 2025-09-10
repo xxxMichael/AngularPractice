@@ -11,10 +11,17 @@
         <mat-form-field appearance="outline" class="full-width">
             <input matInput placeholder="ingrese su numero de cedula">
         </mat-form-field>
+
         <strong class="text"> Contraseña:</strong>
         <mat-form-field appearance="outline" class="full-width">
             <input matInput type="password" placeholder="ingrese su contraseña">
         </mat-form-field>
+        <!-- componente personalizado  -->
+        <app-form-field type="text"  label="Input Personalizado" 
+        placeholder="ingrese su informacion"
+            class="full-width" appearance="outline">
+        </app-form-field>
+
         <!--olvidaste tu contraseña-->
         <div class="forgot-password"><a>Olvidaste tu contraseña?</a> </div>
 
@@ -22,6 +29,10 @@
         <button mat-raised-button color="primary" class="btn-login">
             Iniciar Sesión
         </button>
+        <!--<app-button label="Iniciar Sesión" type="elevated" >
+    
+    </app-button>
+-->
     </form>
-    <!--formulario-->   
+    <!--formulario-->
 </div>
